@@ -1,4 +1,4 @@
-ㅤㅤㅤㅤ[新book](https://evildirectorfies.atabook.org/) ㅤㅤㅤ[fluffle](https://fluffle.cc/antagggs)
+ㅤㅤㅤㅤ[新book](https://evildirectorfies.atabook.org/) ㅤㅤㅤ[strawpage](https://s9oke.straw.page)
 
 <div align="center">
 
